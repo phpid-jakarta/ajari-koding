@@ -685,7 +685,7 @@ Diurutkan berdasarkan abjad dan dipisahkan berdasarkan tipe
 
 ### KULIKGITHUB
 
-- Creator: mia
+- Creator: Fajri Wildana
 - URL: https://kulikgithub.my.id
 - Description: Blog tutorial GitHub dan Git bahasa Indonesia untuk pemula, langkah demi langkah, dilengkapi web tools gratis.
 - Topic Tags: Git, GitHub, Tutorial
